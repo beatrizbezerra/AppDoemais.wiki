@@ -22,3 +22,5 @@ Está pronto o protótipo de baixa fidelidade.
 Está em andamento a construção do protótipo de média fidelidade = Vitória
 
 Está em andamento a construção da logo = Ana
+
+Definição das cores do app: azul/ esverdeado
