@@ -23,4 +23,14 @@ Está em andamento a construção do protótipo de média fidelidade = Vitória
 
 Está em andamento a construção da logo = Ana
 
-Definição das cores do app: azul/ esverdeado
+Definição das cores do app: azul/ esverdeado 
+#87ddcc (verde agua)
+
+
+#00303F (azul)
+
+
+#ffd400 (amarelo)
+
+
+#d9f4eb (verde suave)
