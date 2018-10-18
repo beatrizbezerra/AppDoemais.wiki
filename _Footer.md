@@ -1,4 +1,4 @@
-###  27/09/2018 1º reunião oficial. 
+###  27/09/2018 1º Reunião.
 1º  Decidir o básico das funcionalidades no papel, juntamente com as telas = Adrielly e Ana
 
 
@@ -15,3 +15,10 @@ Períodos:
 
 2º--------- 8: 2º , 3º
 
+## 18/10/2018 2º Reunião.
+
+Está pronto o protótipo de baixa fidelidade. 
+
+Está em andamento a construção do protótipo de média fidelidade = Vitória
+
+Está em andamento a construção da logo = Ana
