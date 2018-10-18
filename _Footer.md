@@ -15,7 +15,7 @@ Períodos:
 
 2º--------- 8: 2º , 3º
 
-## 18/10/2018 2º Reunião.
+### 18/10/2018 2º Reunião.
 
 Está pronto o protótipo de baixa fidelidade. 
 
