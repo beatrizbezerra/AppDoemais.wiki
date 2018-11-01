@@ -39,3 +39,6 @@ Definição das cores do app: azul/ esverdeado
 Foi definido as tarefas por dupla:
 Adrielly e Vitória fazer a tela de doação.
 Ana e Beatriz fazer a tela inicial, cadastro e login.
+
+### 01/11/2018
+construção das páginas definidas anteriormente
