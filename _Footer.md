@@ -41,4 +41,4 @@ Adrielly e Vitória fazer a tela de doação.
 Ana e Beatriz fazer a tela inicial, cadastro e login.
 
 ### 01/11/2018 4º Reunião
-construção das páginas definidas anteriormente
+Construção das páginas definidas anteriormente
