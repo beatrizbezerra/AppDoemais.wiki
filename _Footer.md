@@ -42,3 +42,6 @@ Ana e Beatriz fazer a tela inicial, cadastro e login.
 
 ### 01/11/2018 4º Reunião
 Construção das páginas definidas anteriormente
+
+### 08/11/2018 5º Reunião
+A Adrielly e a Vitória não estão presentes, pois estão na FETEC. Hoje, nós (Beatriz e Ana) continuamos ao desenvolvimento da tela inicial, tela de cadastro e de login.
