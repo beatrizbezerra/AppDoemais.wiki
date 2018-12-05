@@ -38,3 +38,6 @@ A Adrielly e a Vitória não estão presentes, pois estão na FETEC. Hoje, nós 
 
 ### 29/11/2018 6º Reunião
 Continuamos a dar andamento no desenvolvimento do aplicativo, testamos o código no emulador, para ver o que aparecia, para podermos estilizar as telas com CSS. 
+
+### 05/12/2018 (quarta com horário de quinta)7º Reunião
+Arrumando a página de login e na tela de doação.
